@@ -1,6 +1,6 @@
 {
   "schema": "makine-six-support-v2",
-  "generated_at_utc": "2026-12-02T18:15:26Z",
+  "generated_at_utc": "2026-12-03T19:58:51Z",
   "mission": "COINLIVE_INDEPENDENT_SUPPORT",
   "retired_idea_count": 57,
   "ideas_in_active_service": 0,
@@ -10,23 +10,23 @@
   "sources": {
     "alti": {
       "repo": "onurqlp/alti-quant-lab",
-      "sha": "0024452f6bcffbbb7cbd014ab2a84aa2ad9b7148",
-      "scan_id": "alti-20261202T1254Z",
-      "observed_at_utc": "2026-12-02T12:54:37Z",
-      "age_minutes": 320.82,
+      "sha": "27d402ca4b35a66109e79712240d04123f8cdecf",
+      "scan_id": "alti-20261203T1540Z",
+      "observed_at_utc": "2026-12-03T15:40:09Z",
+      "age_minutes": 258.7,
       "state": "STALE",
       "scan_status": "PARTIAL_LIVE",
       "provider_error_count": 3,
       "public_inputs": {},
       "warnings": [],
-      "sha256": "7315b3592fc04af40118eccba93bf11dfbdda4c58964316ecf18f3cac94cbf36"
+      "sha256": "20600616c9e8c92d3ae0668e5c7269adadf9185b1ff0953d3fe6453283334f13"
     },
     "coinlive": {
       "repo": "onurqlp/coin-live-pro",
-      "sha": "a69c5b5b2b84e7072bf3901a05d1caaa03018a8e",
+      "sha": "5194c4b9b78d402f80291ee7a5bc3e986697ab28",
       "scan_id": "e61cafe135ea164a0659670d",
       "observed_at_utc": "2026-11-09T18:00:18.627000+00:00",
-      "age_minutes": 33135.13,
+      "age_minutes": 34678.54,
       "state": "STALE",
       "health": "DEGRADED_SCHEDULE_GAP",
       "warnings": [
@@ -136,12 +136,12 @@
   ],
   "feed": {
     "schema": "makine-coinlive-support-feed-v2",
-    "generated_at_utc": "2026-12-02T18:15:26Z",
+    "generated_at_utc": "2026-12-03T19:58:51Z",
     "source": "onurqlp/makine-core",
-    "coinlive_sha": "a69c5b5b2b84e7072bf3901a05d1caaa03018a8e",
+    "coinlive_sha": "5194c4b9b78d402f80291ee7a5bc3e986697ab28",
     "coinlive_scan_id": "e61cafe135ea164a0659670d",
-    "alti_sha": "0024452f6bcffbbb7cbd014ab2a84aa2ad9b7148",
-    "alti_scan_id": "alti-20261202T1254Z",
+    "alti_sha": "27d402ca4b35a66109e79712240d04123f8cdecf",
+    "alti_scan_id": "alti-20261203T1540Z",
     "status": "NO_VERIFIED_CONTEXT",
     "funding_observations": [],
     "watched_funding_matches": [],
