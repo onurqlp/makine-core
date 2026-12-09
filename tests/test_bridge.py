@@ -10,10 +10,11 @@ from makine.bridge import build,pinned,persist,MODULES
 NOW=dt.datetime(2026,10,18,9,tzinfo=dt.timezone.utc)
 SHA="a"*40
 def data(x):return json.dumps(x).encode()
-def source_fixture(*,stale=False,no_alti=False,enriched=False,with_eod=False):
+def source_fixture(*,stale=False,no_alti=False,enriched=False,with_eod=False, aligned=False, alti_status=None):
     t="2026-10-17T06:00:00Z" if stale else "2026-10-18T08:59:00Z"
     radar={"scan_id":"c1","no_real_orders":True,"watch":[{"symbol":"BTCUSDT"}],"counts":{"watch":1}}
     health={"last_scan_id":"c1","status":"OK","schedule_proven":True}
+    if aligned:health.update(last_scan_id="health-unique",publication_scan_id="c1")
     man={"scan_id":"c1","finished_at_utc":t,"publication_valid":True,"no_real_orders":True,
          "sources":{"v4-radar":{"sha256":hashlib.sha256(data(radar)).hexdigest()},
                     "health":{"sha256":hashlib.sha256(data(health)).hexdigest()}}}
@@ -28,6 +29,8 @@ def source_fixture(*,stale=False,no_alti=False,enriched=False,with_eod=False):
          "last_realized_time_utc":"2026-10-18T08:00:00Z",
          "data_label":"READ_ONLY_LIVE","rate_unit":"SIGNED_FRACTION_PER_EVENT",
          "interval_hours":8}]}
+    if alti_status is not None:
+        a["scan_status"]=alti_status;a["errors"]=[]
     if enriched:
         for s in strategies:
             if s['id'] in ('A3','B2'):s['data_label']='READ_ONLY_LIVE'
@@ -115,6 +118,17 @@ class SupportTests(unittest.TestCase):
             self.assertFalse(m[code]["executable"])
             self.assertFalse(m[code]["signal"])
         self.assertEqual(x["feed"]["trade_candidates"],[])
+    def test_health_and_alti_contracts(self):
+        x=build(NOW,source_fixture(aligned=True,alti_status="READ_ONLY_LIVE"))
+        self.assertEqual(x["sources"]["coinlive"]["state"],"FRESH")
+        self.assertNotIn("HEALTH_SCAN_LAG",x["sources"]["coinlive"]["warnings"])
+        self.assertEqual(x["sources"]["alti"]["state"],"FRESH")
+        y=build(NOW,source_fixture(aligned=True,alti_status="NO_VALID_LIVE_DATA"))
+        self.assertEqual(y["sources"]["alti"]["state"],"UNAVAILABLE")
+        self.assertEqual(y["state"],"NO_VERIFIED_CONTEXT")
+        self.assertEqual(y["observing_count"],0)
+        self.assertEqual(y["feed"]["trade_candidates"],[])
+
     def test_no_fabricated_data_if_stale(self):
         x=build(NOW,source_fixture(stale=True))
         self.assertEqual(x["observing_count"],0)

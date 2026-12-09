@@ -77,7 +77,8 @@ def load_coin(now,fetcher=fetch):
     scan=manifest.get("scan_id")
     if not scan or scan!=radar.get("scan_id"):
         reasons.append("SCAN_MISMATCH")
-    if scan!=health.get("last_scan_id"):
+    # Health event IDs and publication scan IDs are different namespaces.
+    if scan!=health.get("publication_scan_id",health.get("last_scan_id")):
         reasons.append("HEALTH_SCAN_LAG")
     for key,path in (("v4-radar",paths[1]),("health",paths[2])):
         expected=(manifest.get("sources",{}).get(key) or {}).get("sha256")
@@ -89,7 +90,9 @@ def load_coin(now,fetcher=fetch):
     status="FRESH" if a is not None and -5<=a<=45 else "STALE"
     if any(r.startswith(("SCAN_MISMATCH","HASH_MISMATCH","SOURCE_SAFETY_UNVERIFIED")) for r in reasons):status="INVALID"
     elif status=="FRESH" and (health.get("status")!="OK" or reasons):status="PARTIAL"
-    if health.get("schedule_proven") is not True:reasons.append("CRON_NOT_PROVEN")
+    if health.get("schedule_proven") is not True:
+        reasons.append("CRON_NOT_PROVEN")
+        if status=="FRESH":status="PARTIAL"
     watches=sorted({x["symbol"] for x in (radar.get("watch") or [])
                     if isinstance(x,dict) and isinstance(x.get("symbol"),str)})[:150]
     return {"repo":SOURCES["coinlive"],"sha":sha,"scan_id":scan,
@@ -108,8 +111,11 @@ def load_alti(now,fetcher=fetch):
     if report.get("synthetic_data_in_report") is True:warnings.append("SYNTHETIC_DATA")
     a=age(report.get("generated_at_utc"),now)
     state="FRESH" if a is not None and -5<=a<=120 else "STALE"
+    status=report.get("scan_status")
     if warnings:state="INVALID"
-    elif state=="FRESH" and (report.get("errors") or report.get("scan_status")!="OK"):
+    elif status=="NO_VALID_LIVE_DATA":state="UNAVAILABLE"
+    elif status not in ("READ_ONLY_LIVE","PARTIAL_LIVE","OK"):state="INVALID"
+    elif state=="FRESH" and (report.get("errors") or status=="PARTIAL_LIVE"):
         state="PARTIAL"
     funding=[]
     if state in ("FRESH","PARTIAL"):
@@ -260,7 +266,8 @@ def build(now=None,fetcher=fetch):
     return {"schema":"makine-six-support-v2","generated_at_utc":nowstr,
         "mission":"COINLIVE_INDEPENDENT_SUPPORT","retired_idea_count":57,
         "ideas_in_active_service":0,"module_count":6,"observing_count":observing,
-        "state":"PARTIAL" if any(x["state"]!="OBSERVING" for x in items) else "READY",
+        "state":("NO_VERIFIED_CONTEXT" if not (context_ok and alti_ok) else
+                 "READY" if observing==len(MODULES) and coin.get("state")==alti.get("state")=="FRESH" else "PARTIAL"),
         "sources":{"alti":{k:v for k,v in alti.items() if k not in ("strategies","funding")},
                    "coinlive":{k:v for k,v in coin.items() if k!="watched_symbols"}},
         "modules":items,"feed":feed,"safety":{"no_orders":True,"no_paper_fills":True,
