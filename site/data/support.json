@@ -1,19 +1,19 @@
 {
   "schema": "makine-six-support-v2",
-  "generated_at_utc": "2026-12-09T18:56:07Z",
+  "generated_at_utc": "2026-12-09T19:32:28Z",
   "mission": "COINLIVE_INDEPENDENT_SUPPORT",
   "retired_idea_count": 57,
   "ideas_in_active_service": 0,
   "module_count": 6,
   "observing_count": 0,
-  "state": "PARTIAL",
+  "state": "NO_VERIFIED_CONTEXT",
   "sources": {
     "alti": {
       "repo": "onurqlp/alti-quant-lab",
-      "sha": "a690fb97f330d4b5142a9db3bd5178b43fdd5deb",
+      "sha": "e8d21352154f455339c68745e03497e877cf7135",
       "scan_id": "alti-20261209T1516Z",
       "observed_at_utc": "2026-12-09T15:16:31Z",
-      "age_minutes": 219.62,
+      "age_minutes": 255.95,
       "state": "STALE",
       "scan_status": "PARTIAL_LIVE",
       "provider_error_count": 2,
@@ -23,10 +23,10 @@
     },
     "coinlive": {
       "repo": "onurqlp/coin-live-pro",
-      "sha": "d0abdf565ca0bb799182f43b4f1a5a0c0cd13f8d",
+      "sha": "d0146d6a72dfc199713a332b2849b87b31616296",
       "scan_id": "e61cafe135ea164a0659670d",
       "observed_at_utc": "2026-11-09T18:00:18.627000+00:00",
-      "age_minutes": 43255.82,
+      "age_minutes": 43292.16,
       "state": "STALE",
       "health": "DEGRADED_SCHEDULE_GAP",
       "warnings": [
@@ -136,11 +136,11 @@
   ],
   "feed": {
     "schema": "makine-coinlive-support-feed-v2",
-    "generated_at_utc": "2026-12-09T18:56:07Z",
+    "generated_at_utc": "2026-12-09T19:32:28Z",
     "source": "onurqlp/makine-core",
-    "coinlive_sha": "d0abdf565ca0bb799182f43b4f1a5a0c0cd13f8d",
+    "coinlive_sha": "d0146d6a72dfc199713a332b2849b87b31616296",
     "coinlive_scan_id": "e61cafe135ea164a0659670d",
-    "alti_sha": "a690fb97f330d4b5142a9db3bd5178b43fdd5deb",
+    "alti_sha": "e8d21352154f455339c68745e03497e877cf7135",
     "alti_scan_id": "alti-20261209T1516Z",
     "status": "NO_VERIFIED_CONTEXT",
     "funding_observations": [],
@@ -160,7 +160,7 @@
     "no_automated_signals": true
   },
   "runtime": {
-    "event": "schedule",
+    "event": "push",
     "mode": "SCHEDULED_READ_ONLY",
     "ai_agent": false
   }

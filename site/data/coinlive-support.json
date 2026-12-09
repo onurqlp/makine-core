@@ -1,10 +1,10 @@
 {
   "schema": "makine-coinlive-support-feed-v2",
-  "generated_at_utc": "2026-12-09T18:56:07Z",
+  "generated_at_utc": "2026-12-09T19:32:28Z",
   "source": "onurqlp/makine-core",
-  "coinlive_sha": "d0abdf565ca0bb799182f43b4f1a5a0c0cd13f8d",
+  "coinlive_sha": "d0146d6a72dfc199713a332b2849b87b31616296",
   "coinlive_scan_id": "e61cafe135ea164a0659670d",
-  "alti_sha": "a690fb97f330d4b5142a9db3bd5178b43fdd5deb",
+  "alti_sha": "e8d21352154f455339c68745e03497e877cf7135",
   "alti_scan_id": "alti-20261209T1516Z",
   "status": "NO_VERIFIED_CONTEXT",
   "funding_observations": [],
