@@ -1680,6 +1680,14 @@
       "alti": "STALE",
       "coinlive": "PARTIAL",
       "observing_count": 0
+    },
+    {
+      "generated_at_utc": "2026-12-13T01:34:53Z",
+      "event": "schedule",
+      "state": "NO_VERIFIED_CONTEXT",
+      "alti": "STALE",
+      "coinlive": "PARTIAL",
+      "observing_count": 0
     }
   ]
 }

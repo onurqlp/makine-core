@@ -1,6 +1,6 @@
 {
   "schema": "makine-six-support-v2",
-  "generated_at_utc": "2026-12-12T09:30:37Z",
+  "generated_at_utc": "2026-12-13T01:34:53Z",
   "mission": "COINLIVE_INDEPENDENT_SUPPORT",
   "retired_idea_count": 57,
   "ideas_in_active_service": 0,
@@ -10,33 +10,33 @@
   "sources": {
     "alti": {
       "repo": "onurqlp/alti-quant-lab",
-      "sha": "7d87887994b7be4a9c9bb2928946777d52d64041",
-      "scan_id": "alti-20261212T0516Z",
-      "observed_at_utc": "2026-12-12T05:16:01Z",
-      "age_minutes": 254.6,
+      "sha": "70671ef1b096d482290119a303dd78decd745e69",
+      "scan_id": "alti-20261212T2057Z",
+      "observed_at_utc": "2026-12-12T20:57:38Z",
+      "age_minutes": 277.26,
       "state": "STALE",
       "scan_status": "PARTIAL_LIVE",
       "provider_error_count": 2,
       "public_inputs": {},
       "warnings": [],
-      "sha256": "92cec571917311229984c75390c25093cc40b86669b9b7188d0a1b47f4a45594"
+      "sha256": "0931d10526615df502a5a1853496e7c3d9c2ce9d8be6cd59fcac5483f6954ca8"
     },
     "coinlive": {
       "repo": "onurqlp/coin-live-pro",
-      "sha": "f05109d284dce9423227c8efefede4306b11d974",
-      "scan_id": "1555824d8e4a7474a902ba50",
-      "observed_at_utc": "2026-12-12T09:25:13.563000+00:00",
-      "age_minutes": 5.39,
+      "sha": "fbbbed30c243ff95050085aaa1896e7d4c647eb4",
+      "scan_id": "8b012c67e4e0d392729e6a76",
+      "observed_at_utc": "2026-12-13T01:25:14.683000+00:00",
+      "age_minutes": 9.65,
       "state": "PARTIAL",
       "health": "DEGRADED_SCHEDULE_GAP",
       "warnings": [],
       "counts": {
         "spotlight": 0,
-        "motion": 3,
+        "motion": 1,
         "watch": 40,
-        "recheck_pending": 130,
+        "recheck_pending": 129,
         "active_total": 150,
-        "archived_total": 9658
+        "archived_total": 9884
       }
     }
   },
@@ -134,12 +134,12 @@
   ],
   "feed": {
     "schema": "makine-coinlive-support-feed-v2",
-    "generated_at_utc": "2026-12-12T09:30:37Z",
+    "generated_at_utc": "2026-12-13T01:34:53Z",
     "source": "onurqlp/makine-core",
-    "coinlive_sha": "f05109d284dce9423227c8efefede4306b11d974",
-    "coinlive_scan_id": "1555824d8e4a7474a902ba50",
-    "alti_sha": "7d87887994b7be4a9c9bb2928946777d52d64041",
-    "alti_scan_id": "alti-20261212T0516Z",
+    "coinlive_sha": "fbbbed30c243ff95050085aaa1896e7d4c647eb4",
+    "coinlive_scan_id": "8b012c67e4e0d392729e6a76",
+    "alti_sha": "70671ef1b096d482290119a303dd78decd745e69",
+    "alti_scan_id": "alti-20261212T2057Z",
     "status": "NO_VERIFIED_CONTEXT",
     "funding_observations": [],
     "watched_funding_matches": [],
