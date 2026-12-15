@@ -1,9 +1,9 @@
 {
   "schema": "makine-coinlive-research-handoff-v1",
   "generator": "MAKINE_CORE",
-  "generated_at_utc": "2026-12-14T23:29:41Z",
-  "source_commit_sha": "4337737b41533e1defc7193225af96d863e38e71",
-  "source_scan_id": "fe7399e02cb6e745fbd56b34",
+  "generated_at_utc": "2026-12-15T17:02:46Z",
+  "source_commit_sha": "807abfeac284d30a92a4484084de1c43c95a7a7d",
+  "source_scan_id": "a34f487485a066463198ec0f",
   "source_integrity": "VERIFIED",
   "source_fresh_at_import": true,
   "can_promote_to_live_signal": false,
@@ -15,14 +15,14 @@
     "status": "NO_VERIFIED_CONTEXT",
     "radar_counts": {
       "spotlight": 0,
-      "motion": 7,
+      "motion": 1,
       "watch": 40,
-      "recheck_pending": 129,
+      "recheck_pending": 132,
       "active_total": 150,
-      "archived_total": 11052
+      "archived_total": 11394
     },
     "health": "DEGRADED_SCHEDULE_GAP",
-    "import_timestamp": "2026-12-14T23:29:41Z",
+    "import_timestamp": "2026-12-15T17:02:46Z",
     "alti_source_state": "STALE",
     "funding_watch_matches": [],
     "modules_observing": 0,
