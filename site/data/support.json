@@ -1,6 +1,6 @@
 {
   "schema": "makine-six-support-v2",
-  "generated_at_utc": "2026-12-16T08:03:03Z",
+  "generated_at_utc": "2026-12-16T18:55:55Z",
   "mission": "COINLIVE_INDEPENDENT_SUPPORT",
   "retired_idea_count": 57,
   "ideas_in_active_service": 0,
@@ -10,10 +10,10 @@
   "sources": {
     "alti": {
       "repo": "onurqlp/alti-quant-lab",
-      "sha": "0ec3e485d4461d735028657f7b868dc5ee805aeb",
-      "scan_id": "alti-20261216T0622Z",
-      "observed_at_utc": "2026-12-16T06:22:46Z",
-      "age_minutes": 100.3,
+      "sha": "cd004bacf2ff012ecbb63aa68ff6208ab9eaf99e",
+      "scan_id": "alti-20261216T1728Z",
+      "observed_at_utc": "2026-12-16T17:28:51Z",
+      "age_minutes": 87.08,
       "state": "PARTIAL",
       "scan_status": "PARTIAL_LIVE",
       "provider_error_count": 2,
@@ -70,16 +70,16 @@
           ],
           "best_quotes": {
             "OKX": {
-              "bid": 1.00106,
-              "ask": 1.00107,
-              "bid_qty_base": 172326.936925,
-              "ask_qty_base": 73295.164923
+              "bid": 1.00104,
+              "ask": 1.00105,
+              "bid_qty_base": 476527.273839,
+              "ask_qty_base": 53868.540856
             },
             "KRAKEN": {
               "bid": 1.001,
               "ask": 1.0011,
-              "bid_qty_base": 335122.48,
-              "ask_qty_base": 1164993.398
+              "bid_qty_base": 148920.624,
+              "ask_qty_base": 1391489.005
             }
           },
           "routes": [
@@ -87,9 +87,9 @@
               "buy_venue": "OKX",
               "sell_venue": "KRAKEN",
               "base_units": 1000.0,
-              "buy_vwap": 1.00107,
+              "buy_vwap": 1.00105,
               "sell_vwap": 1.001,
-              "gross_spread_bps": -0.699,
+              "gross_spread_bps": -0.499,
               "net_spread_bps": null,
               "net_pnl": null,
               "fees_known": false,
@@ -101,8 +101,8 @@
               "sell_venue": "OKX",
               "base_units": 1000.0,
               "buy_vwap": 1.0011,
-              "sell_vwap": 1.00106,
-              "gross_spread_bps": -0.4,
+              "sell_vwap": 1.00104,
+              "gross_spread_bps": -0.599,
               "net_spread_bps": null,
               "net_pnl": null,
               "fees_known": false,
@@ -110,7 +110,7 @@
               "reason": "No verified fees, simultaneous executable quotes, custody or transfer route"
             }
           ],
-          "asof_utc": "2026-12-16T06:22:46Z",
+          "asof_utc": "2026-12-16T17:28:51Z",
           "actionable": false
         },
         "A3": {
@@ -150,24 +150,24 @@
         }
       },
       "warnings": [],
-      "sha256": "28180f534d2d16b6d5dc612730f9907f2b05f9590b5c597f370eadbd892ba122"
+      "sha256": "52daaeaf5022918e893b0c28e94ff7513a22444d3435ccc8e061c4901d6e2222"
     },
     "coinlive": {
       "repo": "onurqlp/coin-live-pro",
-      "sha": "85bc8385631fc672f67d3fdac66bc2c7b28466d2",
-      "scan_id": "4d43ccfa162496c1f833f9a0",
-      "observed_at_utc": "2026-12-16T07:55:25.683000+00:00",
-      "age_minutes": 7.64,
-      "state": "PARTIAL",
-      "health": "DEGRADED_SCHEDULE_GAP",
+      "sha": "1d6c0a76c69a89f4762f72e691fa2780d710c738",
+      "scan_id": "3ba239c9ebe7138b1f618ae5",
+      "observed_at_utc": "2026-12-16T18:50:27.919000+00:00",
+      "age_minutes": 5.46,
+      "state": "FRESH",
+      "health": "OK",
       "warnings": [],
       "counts": {
-        "spotlight": 0,
-        "motion": 3,
+        "spotlight": 1,
+        "motion": 4,
         "watch": 40,
-        "recheck_pending": 130,
-        "active_total": 150,
-        "archived_total": 11699
+        "recheck_pending": 133,
+        "active_total": 148,
+        "archived_total": 12067
       }
     }
   },
@@ -298,22 +298,21 @@
         {
           "symbol": "BTCUSDT",
           "venue": "OKX",
-          "last_realized_rate_fraction_per_event": 6.38069720098e-05,
-          "last_realized_time_utc": "2026-12-16T00:00:00Z",
+          "last_realized_rate_fraction_per_event": 6.31725299372e-05,
+          "last_realized_time_utc": "2026-12-16T16:00:00Z",
           "interval_hours": 8.0,
           "executable": false
         },
         {
           "symbol": "ETHUSDT",
           "venue": "OKX",
-          "last_realized_rate_fraction_per_event": 5.72910293193e-05,
-          "last_realized_time_utc": "2026-12-16T00:00:00Z",
+          "last_realized_rate_fraction_per_event": 4.33072500649e-05,
+          "last_realized_time_utc": "2026-12-16T16:00:00Z",
           "interval_hours": 8.0,
           "executable": false
         }
       ],
       "coinlive_watch_matches": [
-        "BTCUSDT",
         "ETHUSDT"
       ],
       "data_scope": "REALIZED_FUNDING_ONLY",
@@ -338,16 +337,16 @@
           ],
           "best_quotes": {
             "OKX": {
-              "bid": 1.00106,
-              "ask": 1.00107,
-              "bid_qty_base": 172326.936925,
-              "ask_qty_base": 73295.164923
+              "bid": 1.00104,
+              "ask": 1.00105,
+              "bid_qty_base": 476527.273839,
+              "ask_qty_base": 53868.540856
             },
             "KRAKEN": {
               "bid": 1.001,
               "ask": 1.0011,
-              "bid_qty_base": 335122.48,
-              "ask_qty_base": 1164993.398
+              "bid_qty_base": 148920.624,
+              "ask_qty_base": 1391489.005
             }
           },
           "routes": [
@@ -355,9 +354,9 @@
               "buy_venue": "OKX",
               "sell_venue": "KRAKEN",
               "base_units": 1000.0,
-              "buy_vwap": 1.00107,
+              "buy_vwap": 1.00105,
               "sell_vwap": 1.001,
-              "gross_spread_bps": -0.699,
+              "gross_spread_bps": -0.499,
               "net_spread_bps": null,
               "net_pnl": null,
               "fees_known": false,
@@ -369,8 +368,8 @@
               "sell_venue": "OKX",
               "base_units": 1000.0,
               "buy_vwap": 1.0011,
-              "sell_vwap": 1.00106,
-              "gross_spread_bps": -0.4,
+              "sell_vwap": 1.00104,
+              "gross_spread_bps": -0.599,
               "net_spread_bps": null,
               "net_pnl": null,
               "fees_known": false,
@@ -378,7 +377,7 @@
               "reason": "No verified fees, simultaneous executable quotes, custody or transfer route"
             }
           ],
-          "asof_utc": "2026-12-16T06:22:46Z",
+          "asof_utc": "2026-12-16T17:28:51Z",
           "actionable": false
         }
       ],
@@ -420,33 +419,32 @@
   ],
   "feed": {
     "schema": "makine-coinlive-support-feed-v2",
-    "generated_at_utc": "2026-12-16T08:03:03Z",
+    "generated_at_utc": "2026-12-16T18:55:55Z",
     "source": "onurqlp/makine-core",
-    "coinlive_sha": "85bc8385631fc672f67d3fdac66bc2c7b28466d2",
-    "coinlive_scan_id": "4d43ccfa162496c1f833f9a0",
-    "alti_sha": "0ec3e485d4461d735028657f7b868dc5ee805aeb",
-    "alti_scan_id": "alti-20261216T0622Z",
+    "coinlive_sha": "1d6c0a76c69a89f4762f72e691fa2780d710c738",
+    "coinlive_scan_id": "3ba239c9ebe7138b1f618ae5",
+    "alti_sha": "cd004bacf2ff012ecbb63aa68ff6208ab9eaf99e",
+    "alti_scan_id": "alti-20261216T1728Z",
     "status": "LIMITED_READ_ONLY_CONTEXT",
     "funding_observations": [
       {
         "symbol": "BTCUSDT",
         "venue": "OKX",
-        "last_realized_rate_fraction_per_event": 6.38069720098e-05,
-        "last_realized_time_utc": "2026-12-16T00:00:00Z",
+        "last_realized_rate_fraction_per_event": 6.31725299372e-05,
+        "last_realized_time_utc": "2026-12-16T16:00:00Z",
         "interval_hours": 8.0,
         "executable": false
       },
       {
         "symbol": "ETHUSDT",
         "venue": "OKX",
-        "last_realized_rate_fraction_per_event": 5.72910293193e-05,
-        "last_realized_time_utc": "2026-12-16T00:00:00Z",
+        "last_realized_rate_fraction_per_event": 4.33072500649e-05,
+        "last_realized_time_utc": "2026-12-16T16:00:00Z",
         "interval_hours": 8.0,
         "executable": false
       }
     ],
     "watched_funding_matches": [
-      "BTCUSDT",
       "ETHUSDT"
     ],
     "trade_candidates": [],
