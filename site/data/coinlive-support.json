@@ -1,11 +1,11 @@
 {
   "schema": "makine-coinlive-support-feed-v2",
-  "generated_at_utc": "2026-12-16T18:55:55Z",
+  "generated_at_utc": "2026-12-17T00:55:49Z",
   "source": "onurqlp/makine-core",
-  "coinlive_sha": "1d6c0a76c69a89f4762f72e691fa2780d710c738",
-  "coinlive_scan_id": "3ba239c9ebe7138b1f618ae5",
-  "alti_sha": "cd004bacf2ff012ecbb63aa68ff6208ab9eaf99e",
-  "alti_scan_id": "alti-20261216T1728Z",
+  "coinlive_sha": "97065ba7bd6937df1ff4198fbfac842722dbea57",
+  "coinlive_scan_id": "cb8bba4ddc538de1ffd78610",
+  "alti_sha": "ebc11a4b1e01b14a698c6f9384ff5ceed355d9fc",
+  "alti_scan_id": "alti-20261216T2331Z",
   "status": "LIMITED_READ_ONLY_CONTEXT",
   "funding_observations": [
     {
@@ -26,6 +26,7 @@
     }
   ],
   "watched_funding_matches": [
+    "BTCUSDT",
     "ETHUSDT"
   ],
   "trade_candidates": [],

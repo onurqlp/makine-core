@@ -1736,6 +1736,14 @@
       "alti": "PARTIAL",
       "coinlive": "FRESH",
       "observing_count": 6
+    },
+    {
+      "generated_at_utc": "2026-12-17T00:55:49Z",
+      "event": "schedule",
+      "state": "PARTIAL",
+      "alti": "PARTIAL",
+      "coinlive": "FRESH",
+      "observing_count": 6
     }
   ]
 }
