@@ -1,9 +1,9 @@
 {
   "schema": "makine-coinlive-research-handoff-v1",
   "generator": "MAKINE_CORE",
-  "generated_at_utc": "2026-12-17T00:55:49Z",
-  "source_commit_sha": "97065ba7bd6937df1ff4198fbfac842722dbea57",
-  "source_scan_id": "cb8bba4ddc538de1ffd78610",
+  "generated_at_utc": "2026-12-17T07:16:07Z",
+  "source_commit_sha": "757bb42e93daacb4e429b623caed31b33a08ebd5",
+  "source_scan_id": "aa6ee7e8d51100ab36154530",
   "source_integrity": "VERIFIED",
   "source_fresh_at_import": true,
   "can_promote_to_live_signal": false,
@@ -12,23 +12,20 @@
   "can_modify_coins_live_ledger": false,
   "new_trade_candidates": [],
   "market_context": {
-    "status": "SIX_MODULE_LIMITED_CONTEXT",
+    "status": "NO_VERIFIED_CONTEXT",
     "radar_counts": {
       "spotlight": 0,
-      "motion": 0,
+      "motion": 3,
       "watch": 40,
-      "recheck_pending": 128,
+      "recheck_pending": 126,
       "active_total": 150,
-      "archived_total": 12314
+      "archived_total": 12484
     },
-    "health": "OK",
-    "import_timestamp": "2026-12-17T00:55:49Z",
-    "alti_source_state": "PARTIAL",
-    "funding_watch_matches": [
-      "BTCUSDT",
-      "ETHUSDT"
-    ],
-    "modules_observing": 6,
+    "health": "DEGRADED_SCHEDULE_GAP",
+    "import_timestamp": "2026-12-17T07:16:07Z",
+    "alti_source_state": "STALE",
+    "funding_watch_matches": [],
+    "modules_observing": 0,
     "module_ids": [
       "A1",
       "A2",
@@ -43,8 +40,8 @@
       "id": "SUPPORT-A1",
       "module_id": "A1",
       "title": "Hisse pairs",
-      "state": "OBSERVING",
-      "recommendation": "OBSERVATION_ONLY",
+      "state": "BLOCKED_SOURCE",
+      "recommendation": "SOURCE_NOT_READY",
       "not_executable": true,
       "alti_overlap": "A1"
     },
@@ -52,8 +49,8 @@
       "id": "SUPPORT-A2",
       "module_id": "A2",
       "title": "ETF–ETF",
-      "state": "OBSERVING",
-      "recommendation": "OBSERVATION_ONLY",
+      "state": "BLOCKED_SOURCE",
+      "recommendation": "SOURCE_NOT_READY",
       "not_executable": true,
       "alti_overlap": "A2"
     },
@@ -61,8 +58,8 @@
       "id": "SUPPORT-A3",
       "module_id": "A3",
       "title": "İstatistiksel sepet",
-      "state": "OBSERVING",
-      "recommendation": "OBSERVATION_ONLY",
+      "state": "BLOCKED_SOURCE",
+      "recommendation": "SOURCE_NOT_READY",
       "not_executable": true,
       "alti_overlap": "A3"
     },
@@ -70,8 +67,8 @@
       "id": "SUPPORT-B1",
       "module_id": "B1",
       "title": "Perpetual funding",
-      "state": "OBSERVING",
-      "recommendation": "OBSERVATION_ONLY",
+      "state": "BLOCKED_SOURCE",
+      "recommendation": "SOURCE_NOT_READY",
       "not_executable": true,
       "alti_overlap": "B1"
     },
@@ -79,8 +76,8 @@
       "id": "SUPPORT-B2",
       "module_id": "B2",
       "title": "Stablecoin sapması",
-      "state": "OBSERVING",
-      "recommendation": "OBSERVATION_ONLY",
+      "state": "BLOCKED_SOURCE",
+      "recommendation": "SOURCE_NOT_READY",
       "not_executable": true,
       "alti_overlap": "B2"
     },
@@ -88,8 +85,8 @@
       "id": "SUPPORT-T0",
       "module_id": "T0",
       "title": "Tahvil–repo",
-      "state": "OBSERVING",
-      "recommendation": "OBSERVATION_ONLY",
+      "state": "BLOCKED_SOURCE",
+      "recommendation": "SOURCE_NOT_READY",
       "not_executable": true,
       "alti_overlap": "T0"
     }
