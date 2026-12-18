@@ -1,11 +1,11 @@
 {
   "schema": "makine-coinlive-research-handoff-v1",
   "generator": "MAKINE_CORE",
-  "generated_at_utc": "2026-12-18T20:30:21Z",
+  "generated_at_utc": "2026-12-18T23:53:55Z",
   "source_commit_sha": "f98c39ef599c568f2c2c22682d1c9e9c3915e28e",
   "source_scan_id": "1d93d4f581e586f50ef4b1eb",
-  "source_integrity": "VERIFIED",
-  "source_fresh_at_import": true,
+  "source_integrity": "UNVERIFIED",
+  "source_fresh_at_import": false,
   "can_promote_to_live_signal": false,
   "can_modify_live_policy": false,
   "can_execute_orders": false,
@@ -22,10 +22,10 @@
       "archived_total": 13398
     },
     "health": "DEGRADED_SCHEDULE_GAP",
-    "import_timestamp": "2026-12-18T20:30:21Z",
-    "alti_source_state": "STALE",
+    "import_timestamp": "2026-12-18T23:53:55Z",
+    "alti_source_state": "PARTIAL",
     "funding_watch_matches": [],
-    "modules_observing": 0,
+    "modules_observing": 4,
     "module_ids": [
       "A1",
       "A2",
@@ -58,8 +58,8 @@
       "id": "SUPPORT-A3",
       "module_id": "A3",
       "title": "İstatistiksel sepet",
-      "state": "BLOCKED_SOURCE",
-      "recommendation": "SOURCE_NOT_READY",
+      "state": "OBSERVING",
+      "recommendation": "OBSERVATION_ONLY",
       "not_executable": true,
       "alti_overlap": "A3"
     },
@@ -67,8 +67,8 @@
       "id": "SUPPORT-B1",
       "module_id": "B1",
       "title": "Perpetual funding",
-      "state": "BLOCKED_SOURCE",
-      "recommendation": "SOURCE_NOT_READY",
+      "state": "OBSERVING",
+      "recommendation": "OBSERVATION_ONLY",
       "not_executable": true,
       "alti_overlap": "B1"
     },
@@ -76,8 +76,8 @@
       "id": "SUPPORT-B2",
       "module_id": "B2",
       "title": "Stablecoin sapması",
-      "state": "BLOCKED_SOURCE",
-      "recommendation": "SOURCE_NOT_READY",
+      "state": "OBSERVING",
+      "recommendation": "OBSERVATION_ONLY",
       "not_executable": true,
       "alti_overlap": "B2"
     },
@@ -85,8 +85,8 @@
       "id": "SUPPORT-T0",
       "module_id": "T0",
       "title": "Tahvil–repo",
-      "state": "BLOCKED_SOURCE",
-      "recommendation": "SOURCE_NOT_READY",
+      "state": "OBSERVING",
+      "recommendation": "OBSERVATION_ONLY",
       "not_executable": true,
       "alti_overlap": "T0"
     }

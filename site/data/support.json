@@ -1,33 +1,120 @@
 {
   "schema": "makine-six-support-v2",
-  "generated_at_utc": "2026-12-18T20:30:21Z",
+  "generated_at_utc": "2026-12-18T23:53:55Z",
   "mission": "COINLIVE_INDEPENDENT_SUPPORT",
   "retired_idea_count": 57,
   "ideas_in_active_service": 0,
   "module_count": 6,
-  "observing_count": 0,
+  "observing_count": 4,
   "state": "NO_VERIFIED_CONTEXT",
   "sources": {
     "alti": {
       "repo": "onurqlp/alti-quant-lab",
-      "sha": "b6ed5ac1bf101e81bb884d0f2838bb15fe5071f4",
-      "scan_id": "alti-20261218T1816Z",
-      "observed_at_utc": "2026-12-18T18:16:52Z",
-      "age_minutes": 133.49,
-      "state": "STALE",
+      "sha": "10b9e6ceafc29ba4c96ff2a50f829a64dfce8a58",
+      "scan_id": "alti-20261218T2218Z",
+      "observed_at_utc": "2026-12-18T22:18:12Z",
+      "age_minutes": 95.72,
+      "state": "PARTIAL",
       "scan_status": "PARTIAL_LIVE",
       "provider_error_count": 4,
-      "public_inputs": {},
+      "public_inputs": {
+        "B2": {
+          "status": "SCREEN_ONLY",
+          "venues": [
+            "OKX",
+            "KRAKEN"
+          ],
+          "best_quotes": {
+            "OKX": {
+              "bid": 1.00065,
+              "ask": 1.00066,
+              "bid_qty_base": 775846.818293,
+              "ask_qty_base": 91790.771348
+            },
+            "KRAKEN": {
+              "bid": 1.0006,
+              "ask": 1.0007,
+              "bid_qty_base": 358773.749,
+              "ask_qty_base": 1083306.55
+            }
+          },
+          "routes": [
+            {
+              "buy_venue": "OKX",
+              "sell_venue": "KRAKEN",
+              "base_units": 1000.0,
+              "buy_vwap": 1.00066,
+              "sell_vwap": 1.0006,
+              "gross_spread_bps": -0.6,
+              "net_spread_bps": null,
+              "net_pnl": null,
+              "fees_known": false,
+              "status": "SCREEN_ONLY",
+              "reason": "No verified fees, simultaneous executable quotes, custody or transfer route"
+            },
+            {
+              "buy_venue": "KRAKEN",
+              "sell_venue": "OKX",
+              "base_units": 1000.0,
+              "buy_vwap": 1.0007,
+              "sell_vwap": 1.00065,
+              "gross_spread_bps": -0.5,
+              "net_spread_bps": null,
+              "net_pnl": null,
+              "fees_known": false,
+              "status": "SCREEN_ONLY",
+              "reason": "No verified fees, simultaneous executable quotes, custody or transfer route"
+            }
+          ],
+          "asof_utc": "2026-12-18T22:18:12Z",
+          "actionable": false
+        },
+        "A3": {
+          "status": "INPUTS_ONLY",
+          "source": "OKX_SPOT",
+          "symbols": [
+            "BTCUSDT",
+            "ETHUSDT",
+            "SOLUSDT"
+          ],
+          "latest_close_usdt": {
+            "BTC": 44844.4,
+            "ETH": 1437.79,
+            "SOL": 56.11
+          },
+          "return_20d_percent": {
+            "BTC": -25.1632,
+            "ETH": -13.5211,
+            "SOL": -21.6997
+          },
+          "aligned_closed_days": 80,
+          "asof_utc": "2026-12-17T00:00:00Z",
+          "actionable": false
+        },
+        "T0": {
+          "status": "REFERENCE_ONLY",
+          "date_utc": "2026-12-18",
+          "yields_percent": {
+            "1Y": 4.74,
+            "2Y": 4.81,
+            "5Y": 4.82,
+            "10Y": 4.98,
+            "30Y": 5.37
+          },
+          "slope_10y_minus_2y_pct_points": 0.17,
+          "actionable": false
+        }
+      },
       "warnings": [],
-      "sha256": "63cc7409e13fb731ccf624678d38beda66ab18768d35a639c50a7246741e0962"
+      "sha256": "94f9cd25a324f7fdbcd10029fd8cbedcfa5abfaa42483ded2f0ece2fb5080409"
     },
     "coinlive": {
       "repo": "onurqlp/coin-live-pro",
       "sha": "f98c39ef599c568f2c2c22682d1c9e9c3915e28e",
       "scan_id": "1d93d4f581e586f50ef4b1eb",
       "observed_at_utc": "2026-12-18T20:25:37.427000+00:00",
-      "age_minutes": 4.73,
-      "state": "PARTIAL",
+      "age_minutes": 208.3,
+      "state": "STALE",
       "health": "DEGRADED_SCHEDULE_GAP",
       "warnings": [],
       "counts": {
@@ -75,13 +162,36 @@
       "id": "A3",
       "name": "İstatistiksel sepet",
       "purpose": "Cointegration/sepet sapması filtresi",
-      "state": "BLOCKED_SOURCE",
+      "state": "OBSERVING",
       "strategy_state": "INPUTS_ONLY",
       "data_label": "READ_ONLY_LIVE",
-      "blocker": "BTC ETH SOL daily inputs available; Johansen/OOS/borrow unverified",
-      "observations": [],
+      "blocker": null,
+      "observations": [
+        {
+          "status": "INPUTS_ONLY",
+          "source": "OKX_SPOT",
+          "symbols": [
+            "BTCUSDT",
+            "ETHUSDT",
+            "SOLUSDT"
+          ],
+          "latest_close_usdt": {
+            "BTC": 44844.4,
+            "ETH": 1437.79,
+            "SOL": 56.11
+          },
+          "return_20d_percent": {
+            "BTC": -25.1632,
+            "ETH": -13.5211,
+            "SOL": -21.6997
+          },
+          "aligned_closed_days": 80,
+          "asof_utc": "2026-12-17T00:00:00Z",
+          "actionable": false
+        }
+      ],
       "coinlive_watch_matches": [],
-      "data_scope": "NOT_CONNECTED",
+      "data_scope": "DAILY_SPOT_INPUTS_ONLY",
       "signal": false,
       "executable": false,
       "source_repo_write": false
@@ -90,13 +200,33 @@
       "id": "B1",
       "name": "Perpetual funding",
       "purpose": "Funding gözlem ve COIN.LIVE eşleme filtresi",
-      "state": "BLOCKED_SOURCE",
+      "state": "OBSERVING",
       "strategy_state": "WATCH_ONLY",
       "data_label": "READ_ONLY_LIVE",
-      "blocker": "Only realized event observations; trading eligibility/hedging/fees remain unverified",
-      "observations": [],
-      "coinlive_watch_matches": [],
-      "data_scope": "NOT_CONNECTED",
+      "blocker": null,
+      "observations": [
+        {
+          "symbol": "BTCUSDT",
+          "venue": "OKX",
+          "last_realized_rate_fraction_per_event": 4.3362080802e-05,
+          "last_realized_time_utc": "2026-12-18T16:00:00Z",
+          "interval_hours": 8.0,
+          "executable": false
+        },
+        {
+          "symbol": "ETHUSDT",
+          "venue": "OKX",
+          "last_realized_rate_fraction_per_event": 2.01290214333e-05,
+          "last_realized_time_utc": "2026-12-18T16:00:00Z",
+          "interval_hours": 8.0,
+          "executable": false
+        }
+      ],
+      "coinlive_watch_matches": [
+        "BTCUSDT",
+        "ETHUSDT"
+      ],
+      "data_scope": "REALIZED_FUNDING_ONLY",
       "signal": false,
       "executable": false,
       "source_repo_write": false
@@ -105,13 +235,65 @@
       "id": "B2",
       "name": "Stablecoin sapması",
       "purpose": "USDC/USDT çift-borsa sapma filtresi",
-      "state": "BLOCKED_SOURCE",
+      "state": "OBSERVING",
       "strategy_state": "SCREEN_ONLY",
       "data_label": "READ_ONLY_LIVE",
-      "blocker": "Two-way observed orderbook; fees and quote simultaneity unverified",
-      "observations": [],
+      "blocker": null,
+      "observations": [
+        {
+          "status": "SCREEN_ONLY",
+          "venues": [
+            "OKX",
+            "KRAKEN"
+          ],
+          "best_quotes": {
+            "OKX": {
+              "bid": 1.00065,
+              "ask": 1.00066,
+              "bid_qty_base": 775846.818293,
+              "ask_qty_base": 91790.771348
+            },
+            "KRAKEN": {
+              "bid": 1.0006,
+              "ask": 1.0007,
+              "bid_qty_base": 358773.749,
+              "ask_qty_base": 1083306.55
+            }
+          },
+          "routes": [
+            {
+              "buy_venue": "OKX",
+              "sell_venue": "KRAKEN",
+              "base_units": 1000.0,
+              "buy_vwap": 1.00066,
+              "sell_vwap": 1.0006,
+              "gross_spread_bps": -0.6,
+              "net_spread_bps": null,
+              "net_pnl": null,
+              "fees_known": false,
+              "status": "SCREEN_ONLY",
+              "reason": "No verified fees, simultaneous executable quotes, custody or transfer route"
+            },
+            {
+              "buy_venue": "KRAKEN",
+              "sell_venue": "OKX",
+              "base_units": 1000.0,
+              "buy_vwap": 1.0007,
+              "sell_vwap": 1.00065,
+              "gross_spread_bps": -0.5,
+              "net_spread_bps": null,
+              "net_pnl": null,
+              "fees_known": false,
+              "status": "SCREEN_ONLY",
+              "reason": "No verified fees, simultaneous executable quotes, custody or transfer route"
+            }
+          ],
+          "asof_utc": "2026-12-18T22:18:12Z",
+          "actionable": false
+        }
+      ],
       "coinlive_watch_matches": [],
-      "data_scope": "NOT_CONNECTED",
+      "data_scope": "CROSS_VENUE_BOOK_SCREEN_ONLY",
       "signal": false,
       "executable": false,
       "source_repo_write": false
@@ -120,13 +302,27 @@
       "id": "T0",
       "name": "Tahvil–repo",
       "purpose": "Tahvil/repo finansman filtresi",
-      "state": "BLOCKED_SOURCE",
+      "state": "OBSERVING",
       "strategy_state": "REFERENCE_ONLY",
       "data_label": "REFERENCE_ONLY",
-      "blocker": "Treasury par yield curve available; dealer repo and dirty prices missing",
-      "observations": [],
+      "blocker": null,
+      "observations": [
+        {
+          "status": "REFERENCE_ONLY",
+          "date_utc": "2026-12-18",
+          "yields_percent": {
+            "1Y": 4.74,
+            "2Y": 4.81,
+            "5Y": 4.82,
+            "10Y": 4.98,
+            "30Y": 5.37
+          },
+          "slope_10y_minus_2y_pct_points": 0.17,
+          "actionable": false
+        }
+      ],
       "coinlive_watch_matches": [],
-      "data_scope": "NOT_CONNECTED",
+      "data_scope": "TREASURY_YIELD_REFERENCE_ONLY",
       "signal": false,
       "executable": false,
       "source_repo_write": false
@@ -134,12 +330,12 @@
   ],
   "feed": {
     "schema": "makine-coinlive-support-feed-v2",
-    "generated_at_utc": "2026-12-18T20:30:21Z",
+    "generated_at_utc": "2026-12-18T23:53:55Z",
     "source": "onurqlp/makine-core",
     "coinlive_sha": "f98c39ef599c568f2c2c22682d1c9e9c3915e28e",
     "coinlive_scan_id": "1d93d4f581e586f50ef4b1eb",
-    "alti_sha": "b6ed5ac1bf101e81bb884d0f2838bb15fe5071f4",
-    "alti_scan_id": "alti-20261218T1816Z",
+    "alti_sha": "10b9e6ceafc29ba4c96ff2a50f829a64dfce8a58",
+    "alti_scan_id": "alti-20261218T2218Z",
     "status": "NO_VERIFIED_CONTEXT",
     "funding_observations": [],
     "watched_funding_matches": [],
