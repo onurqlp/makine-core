@@ -1,26 +1,26 @@
 {
   "schema": "makine-coinlive-support-feed-v2",
-  "generated_at_utc": "2026-12-17T23:04:27Z",
+  "generated_at_utc": "2026-12-18T02:16:48Z",
   "source": "onurqlp/makine-core",
-  "coinlive_sha": "d9efcb1a742d86815e6ac365c310475f82e770a6",
-  "coinlive_scan_id": "9995a474da4ced7a25372753",
-  "alti_sha": "d0763472398ee3026ac9f97299d513574dad9d7a",
-  "alti_scan_id": "alti-20261217T2126Z",
+  "coinlive_sha": "2211998afc77cb2db20fba06a69590f5e3e16dcd",
+  "coinlive_scan_id": "0dce0d7707d6f1bcf1c95dc1",
+  "alti_sha": "5d1035749eb15c9e91cca0d5f8603ac43e8aff65",
+  "alti_scan_id": "alti-20261218T0054Z",
   "status": "LIMITED_READ_ONLY_CONTEXT",
   "funding_observations": [
     {
       "symbol": "BTCUSDT",
       "venue": "OKX",
-      "last_realized_rate_fraction_per_event": 5.90258748552e-05,
-      "last_realized_time_utc": "2026-12-17T16:00:00Z",
+      "last_realized_rate_fraction_per_event": 5.19994429449e-05,
+      "last_realized_time_utc": "2026-12-18T00:00:00Z",
       "interval_hours": 8.0,
       "executable": false
     },
     {
       "symbol": "ETHUSDT",
       "venue": "OKX",
-      "last_realized_rate_fraction_per_event": 0.0001,
-      "last_realized_time_utc": "2026-12-17T16:00:00Z",
+      "last_realized_rate_fraction_per_event": 4.70350506251e-05,
+      "last_realized_time_utc": "2026-12-18T00:00:00Z",
       "interval_hours": 8.0,
       "executable": false
     }

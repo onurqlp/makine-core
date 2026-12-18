@@ -1,9 +1,9 @@
 {
   "schema": "makine-coinlive-research-handoff-v1",
   "generator": "MAKINE_CORE",
-  "generated_at_utc": "2026-12-17T23:04:27Z",
-  "source_commit_sha": "d9efcb1a742d86815e6ac365c310475f82e770a6",
-  "source_scan_id": "9995a474da4ced7a25372753",
+  "generated_at_utc": "2026-12-18T02:16:48Z",
+  "source_commit_sha": "2211998afc77cb2db20fba06a69590f5e3e16dcd",
+  "source_scan_id": "0dce0d7707d6f1bcf1c95dc1",
   "source_integrity": "VERIFIED",
   "source_fresh_at_import": true,
   "can_promote_to_live_signal": false,
@@ -15,14 +15,14 @@
     "status": "SIX_MODULE_LIMITED_CONTEXT",
     "radar_counts": {
       "spotlight": 0,
-      "motion": 0,
+      "motion": 3,
       "watch": 40,
-      "recheck_pending": 128,
+      "recheck_pending": 129,
       "active_total": 150,
-      "archived_total": 12932
+      "archived_total": 13026
     },
     "health": "DEGRADED_SCHEDULE_GAP",
-    "import_timestamp": "2026-12-17T23:04:27Z",
+    "import_timestamp": "2026-12-18T02:16:48Z",
     "alti_source_state": "PARTIAL",
     "funding_watch_matches": [
       "BTCUSDT"
