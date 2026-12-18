@@ -1,9 +1,9 @@
 {
   "schema": "makine-coinlive-research-handoff-v1",
   "generator": "MAKINE_CORE",
-  "generated_at_utc": "2026-12-18T02:16:48Z",
-  "source_commit_sha": "2211998afc77cb2db20fba06a69590f5e3e16dcd",
-  "source_scan_id": "0dce0d7707d6f1bcf1c95dc1",
+  "generated_at_utc": "2026-12-18T08:48:14Z",
+  "source_commit_sha": "9ba6a2f882a866dc5aaaab44ca1849177bce5250",
+  "source_scan_id": "f7a5831e7672887d1d05d408",
   "source_integrity": "VERIFIED",
   "source_fresh_at_import": true,
   "can_promote_to_live_signal": false,
@@ -12,22 +12,20 @@
   "can_modify_coins_live_ledger": false,
   "new_trade_candidates": [],
   "market_context": {
-    "status": "SIX_MODULE_LIMITED_CONTEXT",
+    "status": "NO_VERIFIED_CONTEXT",
     "radar_counts": {
       "spotlight": 0,
-      "motion": 3,
+      "motion": 6,
       "watch": 40,
-      "recheck_pending": 129,
+      "recheck_pending": 130,
       "active_total": 150,
-      "archived_total": 13026
+      "archived_total": 13183
     },
     "health": "DEGRADED_SCHEDULE_GAP",
-    "import_timestamp": "2026-12-18T02:16:48Z",
-    "alti_source_state": "PARTIAL",
-    "funding_watch_matches": [
-      "BTCUSDT"
-    ],
-    "modules_observing": 4,
+    "import_timestamp": "2026-12-18T08:48:14Z",
+    "alti_source_state": "STALE",
+    "funding_watch_matches": [],
+    "modules_observing": 0,
     "module_ids": [
       "A1",
       "A2",
@@ -60,8 +58,8 @@
       "id": "SUPPORT-A3",
       "module_id": "A3",
       "title": "İstatistiksel sepet",
-      "state": "OBSERVING",
-      "recommendation": "OBSERVATION_ONLY",
+      "state": "BLOCKED_SOURCE",
+      "recommendation": "SOURCE_NOT_READY",
       "not_executable": true,
       "alti_overlap": "A3"
     },
@@ -69,8 +67,8 @@
       "id": "SUPPORT-B1",
       "module_id": "B1",
       "title": "Perpetual funding",
-      "state": "OBSERVING",
-      "recommendation": "OBSERVATION_ONLY",
+      "state": "BLOCKED_SOURCE",
+      "recommendation": "SOURCE_NOT_READY",
       "not_executable": true,
       "alti_overlap": "B1"
     },
@@ -78,8 +76,8 @@
       "id": "SUPPORT-B2",
       "module_id": "B2",
       "title": "Stablecoin sapması",
-      "state": "OBSERVING",
-      "recommendation": "OBSERVATION_ONLY",
+      "state": "BLOCKED_SOURCE",
+      "recommendation": "SOURCE_NOT_READY",
       "not_executable": true,
       "alti_overlap": "B2"
     },
@@ -87,8 +85,8 @@
       "id": "SUPPORT-T0",
       "module_id": "T0",
       "title": "Tahvil–repo",
-      "state": "OBSERVING",
-      "recommendation": "OBSERVATION_ONLY",
+      "state": "BLOCKED_SOURCE",
+      "recommendation": "SOURCE_NOT_READY",
       "not_executable": true,
       "alti_overlap": "T0"
     }
