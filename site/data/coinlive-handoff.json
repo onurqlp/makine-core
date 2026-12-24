@@ -1,7 +1,7 @@
 {
   "schema": "makine-coinlive-research-handoff-v1",
   "generator": "MAKINE_CORE",
-  "generated_at_utc": "2026-12-24T08:48:53Z",
+  "generated_at_utc": "2026-12-24T16:28:08Z",
   "source_commit_sha": "7ed4c6c8a9a3a5c841c4009b2d587f7eee7c7b2e",
   "source_scan_id": "1d93d4f581e586f50ef4b1eb",
   "source_integrity": "UNVERIFIED",
@@ -22,7 +22,7 @@
       "archived_total": 13398
     },
     "health": "DEGRADED_SCHEDULE_GAP",
-    "import_timestamp": "2026-12-24T08:48:53Z",
+    "import_timestamp": "2026-12-24T16:28:08Z",
     "alti_source_state": "PARTIAL",
     "funding_watch_matches": [],
     "modules_observing": 4,
