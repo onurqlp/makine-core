@@ -1,7 +1,7 @@
 {
   "schema": "makine-coinlive-research-handoff-v1",
   "generator": "MAKINE_CORE",
-  "generated_at_utc": "2026-12-25T21:36:28Z",
+  "generated_at_utc": "2026-12-26T01:46:20Z",
   "source_commit_sha": null,
   "source_scan_id": null,
   "source_integrity": "UNVERIFIED",
@@ -15,7 +15,7 @@
     "status": "NO_VERIFIED_CONTEXT",
     "radar_counts": {},
     "health": null,
-    "import_timestamp": "2026-12-25T21:36:28Z",
+    "import_timestamp": "2026-12-26T01:46:20Z",
     "alti_source_state": "PARTIAL",
     "funding_watch_matches": [],
     "modules_observing": 4,
