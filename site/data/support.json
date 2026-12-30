@@ -1,6 +1,6 @@
 {
   "schema": "makine-six-support-v2",
-  "generated_at_utc": "2026-12-30T11:50:46Z",
+  "generated_at_utc": "2026-12-30T19:28:33Z",
   "mission": "COINLIVE_INDEPENDENT_SUPPORT",
   "retired_idea_count": 57,
   "ideas_in_active_service": 0,
@@ -10,23 +10,23 @@
   "sources": {
     "alti": {
       "repo": "onurqlp/alti-quant-lab",
-      "sha": "04eba9fa10ea13ee83965d4ed8cb57a3f7cf65fa",
-      "scan_id": "alti-20261230T0513Z",
-      "observed_at_utc": "2026-12-30T05:13:44Z",
-      "age_minutes": 397.05,
+      "sha": "4e2300b102bc2d954a5149c9030000b06fd4b189",
+      "scan_id": "alti-20261230T1302Z",
+      "observed_at_utc": "2026-12-30T13:02:51Z",
+      "age_minutes": 385.7,
       "state": "STALE",
       "scan_status": "PARTIAL_LIVE",
       "provider_error_count": 4,
       "public_inputs": {},
       "warnings": [],
-      "sha256": "404877d68602a4a3c7c075c5389d76058decb0afd327f39eed9f6077b780edad"
+      "sha256": "de82452659826d08607ef5b20e88ccdb557063a2a2d5d80acd5c8b47a9303871"
     },
     "coinlive": {
       "repo": "onurqlp/coin-live-pro",
       "sha": "4ea3c7448046bd722b0f0f2f8f7bab5c32ed3372",
       "scan_id": "1d93d4f581e586f50ef4b1eb",
       "observed_at_utc": "2026-12-18T20:25:37.427000+00:00",
-      "age_minutes": 16765.16,
+      "age_minutes": 17222.93,
       "state": "STALE",
       "health": "DEGRADED_SCHEDULE_GAP",
       "warnings": [],
@@ -134,12 +134,12 @@
   ],
   "feed": {
     "schema": "makine-coinlive-support-feed-v2",
-    "generated_at_utc": "2026-12-30T11:50:46Z",
+    "generated_at_utc": "2026-12-30T19:28:33Z",
     "source": "onurqlp/makine-core",
     "coinlive_sha": "4ea3c7448046bd722b0f0f2f8f7bab5c32ed3372",
     "coinlive_scan_id": "1d93d4f581e586f50ef4b1eb",
-    "alti_sha": "04eba9fa10ea13ee83965d4ed8cb57a3f7cf65fa",
-    "alti_scan_id": "alti-20261230T0513Z",
+    "alti_sha": "4e2300b102bc2d954a5149c9030000b06fd4b189",
+    "alti_scan_id": "alti-20261230T1302Z",
     "status": "NO_VERIFIED_CONTEXT",
     "funding_observations": [],
     "watched_funding_matches": [],
