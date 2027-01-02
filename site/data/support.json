@@ -1,6 +1,6 @@
 {
   "schema": "makine-six-support-v2",
-  "generated_at_utc": "2027-01-02T14:49:05Z",
+  "generated_at_utc": "2027-01-02T19:58:50Z",
   "mission": "COINLIVE_INDEPENDENT_SUPPORT",
   "retired_idea_count": 57,
   "ideas_in_active_service": 0,
@@ -10,23 +10,23 @@
   "sources": {
     "alti": {
       "repo": "onurqlp/alti-quant-lab",
-      "sha": "36e90dd8f6bd6a4eeb8870e8a15a05a919b75ba0",
-      "scan_id": "alti-20270102T0809Z",
-      "observed_at_utc": "2027-01-02T08:09:41Z",
-      "age_minutes": 399.42,
+      "sha": "b3cbb47290ee3aca44fc460c33108aee8970dbb6",
+      "scan_id": "alti-20270102T1538Z",
+      "observed_at_utc": "2027-01-02T15:38:53Z",
+      "age_minutes": 259.96,
       "state": "STALE",
       "scan_status": "PARTIAL_LIVE",
       "provider_error_count": 5,
       "public_inputs": {},
       "warnings": [],
-      "sha256": "259abf3c4dd9273d247c3b9d8d3e8e2bc6a5390a6861ed03a57a719bb539bbdf"
+      "sha256": "ede7d5224b904c97dd6a82c55c80bea0cae2389f0df14807d2c6b02cd929cb82"
     },
     "coinlive": {
       "repo": "onurqlp/coin-live-pro",
       "sha": "4f8aa843d0f992530066c19264ce1ad639363183",
       "scan_id": "1d93d4f581e586f50ef4b1eb",
       "observed_at_utc": "2026-12-18T20:25:37.427000+00:00",
-      "age_minutes": 21263.48,
+      "age_minutes": 21573.22,
       "state": "STALE",
       "health": "DEGRADED_SCHEDULE_GAP",
       "warnings": [],
@@ -134,12 +134,12 @@
   ],
   "feed": {
     "schema": "makine-coinlive-support-feed-v2",
-    "generated_at_utc": "2027-01-02T14:49:05Z",
+    "generated_at_utc": "2027-01-02T19:58:50Z",
     "source": "onurqlp/makine-core",
     "coinlive_sha": "4f8aa843d0f992530066c19264ce1ad639363183",
     "coinlive_scan_id": "1d93d4f581e586f50ef4b1eb",
-    "alti_sha": "36e90dd8f6bd6a4eeb8870e8a15a05a919b75ba0",
-    "alti_scan_id": "alti-20270102T0809Z",
+    "alti_sha": "b3cbb47290ee3aca44fc460c33108aee8970dbb6",
+    "alti_scan_id": "alti-20270102T1538Z",
     "status": "NO_VERIFIED_CONTEXT",
     "funding_observations": [],
     "watched_funding_matches": [],
